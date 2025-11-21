@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background"
+    tools:context=".venta.ui.FormVentaActivity">
+
+    <TextView
+        android:id="@+id/idTitleApp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentStart="true"
+        android:text="Formulario de Venta"
+        android:textSize="35sp"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:layout_marginTop="50dp"/>
+
+    <EditText
+        android:id="@+id/inputBikeCode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/idTitleApp"
+        android:background="@color/purple_ligth"
+        android:layout_marginTop="40dp"
+        android:padding="20dp"
+        android:hint="Código Bicicleta"
+        android:textColorHint="@color/white"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:drawableStart="@drawable/outline_account_box_24"
+        android:drawablePadding="20dp"
+        />
+
+    <EditText
+        android:id="@+id/inputCustomerName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/inputBikeCode"
+        android:background="@color/purple_ligth"
+        android:layout_marginTop="20dp"
+        android:padding="20dp"
+        android:hint="Nombre Cliente"
+        android:textColorHint="@color/white"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:drawableStart="@drawable/outline_account_box_24"
+        android:drawablePadding="20dp"
+        />
+
+    <EditText
+        android:id="@+id/inputQuantity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/inputCustomerName"
+        android:background="@color/purple_ligth"
+        android:layout_marginTop="20dp"
+        android:padding="20dp"
+        android:hint="Cantidad"
+        android:textColorHint="@color/white"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:drawableStart="@drawable/outline_account_box_24"
+        android:drawablePadding="20dp"
+        android:inputType="number"
+        />
+
+    <EditText
+        android:id="@+id/inputTotalAmount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/inputQuantity"
+        android:background="@color/purple_ligth"
+        android:layout_marginTop="20dp"
+        android:padding="20dp"
+        android:hint="Monto Total"
+        android:textColorHint="@color/white"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:drawableStart="@drawable/outline_account_box_24"
+        android:drawablePadding="20dp"
+        android:inputType="numberDecimal"
+        />
+
+    <EditText
+        android:id="@+id/inputSaleDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/inputTotalAmount"
+        android:background="@color/purple_ligth"
+        android:layout_marginTop="20dp"
+        android:padding="20dp"
+        android:hint="Fecha Venta (dd/MM/yyyy)"
+        android:textColorHint="@color/white"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:drawableStart="@drawable/outline_account_box_24"
+        android:drawablePadding="20dp"
+        />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonBack"
+        android:layout_width="180dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/inputSaleDate"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="60dp"
+        android:layout_marginBottom="40dp"
+        android:backgroundTint="@color/blue_ligth"
+        android:text="@string/text_button_back" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonAccept"
+        android:layout_width="180dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/inputSaleDate"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="60dp"
+        android:layout_marginStart="10dp"
+        android:layout_toEndOf="@id/buttonBack"
+        android:backgroundTint="@color/blue_ligth"
+        android:text="Agregar" />
+
+</RelativeLayout>

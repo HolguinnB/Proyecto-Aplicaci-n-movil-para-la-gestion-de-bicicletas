@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardViewVenta"
+    android:layout_margin="12dp"
+    app:cardBackgroundColor="#8A1E70"
+    app:cardCornerRadius="35dp"
+    android:padding="4dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:id="@+id/idImageVenta"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"
+            android:layout_marginEnd="16dp"
+            android:src="@drawable/img_6"/>
+
+        <TextView
+            android:id="@+id/idBikeCode"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Código Bici"
+            android:textSize="20sp"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:layout_toEndOf="@id/idImageVenta"
+            android:layout_alignParentTop="true"/>
+
+        <TextView
+            android:id="@+id/idCustomerName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cliente"
+            android:layout_marginTop="5dp"
+            android:textSize="16sp"
+            android:textColor="@color/white"
+            android:layout_toEndOf="@id/idImageVenta"
+            android:layout_below="@id/idBikeCode"/>
+
+        <TextView
+            android:id="@+id/idQuantity"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cantidad"
+            android:layout_marginTop="5dp"
+            android:textSize="16sp"
+            android:textColor="@color/white"
+            android:layout_toEndOf="@id/idImageVenta"
+            android:layout_below="@id/idCustomerName"/>
+
+        <TextView
+            android:id="@+id/idTotalAmount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Monto Total"
+            android:layout_marginTop="5dp"
+            android:textSize="16sp"
+            android:textColor="@color/white"
+            android:layout_toEndOf="@id/idImageVenta"
+            android:layout_below="@id/idQuantity"/>
+
+        <TextView
+            android:id="@+id/idSaleDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fecha"
+            android:layout_marginTop="5dp"
+            android:textSize="16sp"
+            android:textColor="@color/white"
+            android:layout_toEndOf="@id/idImageVenta"
+            android:layout_below="@id/idTotalAmount"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonUpdate"
+            android:layout_width="115dp"
+            android:layout_height="50dp"
+            android:text="Actualizar"
+            android:layout_below="@id/idSaleDate"
+            android:layout_toEndOf="@id/idImageVenta"
+            android:layout_marginTop="15dp"
+            android:layout_marginEnd="10dp"
+            android:textColor="#8A1E70"
+            android:backgroundTint="@color/white"
+            />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonDelete"
+            android:layout_width="115dp"
+            android:layout_height="50dp"
+            android:text="Eliminar"
+            android:layout_below="@id/idSaleDate"
+            android:layout_toEndOf="@id/buttonUpdate"
+            android:layout_marginTop="15dp"
+            android:textColor="#8A1E70"
+            android:backgroundTint="@color/white"/>
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>
